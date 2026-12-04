@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Norv Pillar</title>
+    <style>
+        :root {
+            --primary: #F4A261;
+            --primary-light: #FED8B1;
+            --primary-dark: #E76F51;
+            --bg-warm: #FFF8F0;
+            --bg-card: #FFFFFF;
+            --text-main: #2D2D2D;
+            --text-secondary: #6B6B6B;
+            --text-light: #9A9A9A;
+            --accent: #E9C46A;
+            --border: #F0E4D6;
+            --shadow: rgba(244, 162, 97, 0.12);
+            --radius: 16px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'SF Pro Display', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(180deg, #FFF8F0 0%, #FEF3E8 100%);
+            color: var(--text-main);
+            line-height: 1.75;
+            font-size: 15px;
+            min-height: 100vh;
+            padding: 20px 16px 40px;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 40px 20px 32px;
+            position: relative;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            border-radius: 2px;
+        }
+
+        .app-name {
+            font-size: 28px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .page-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--text-main);
+            margin-bottom: 12px;
+        }
+
+        .effective-date {
+            display: inline-block;
+            background: var(--bg-card);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            color: var(--text-secondary);
+            box-shadow: 0 2px 8px var(--shadow);
+            border: 1px solid var(--border);
+        }
+
+        /* Intro Card */
+        .intro-card {
+            background: var(--bg-card);
+            border-radius: var(--radius);
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 20px var(--shadow);
+            border: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .intro-card::before {
+            content: '🛡️';
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            font-size: 80px;
+            opacity: 0.06;
+            transform: rotate(15deg);
+        }
+
+        .intro-text {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            position: relative;
+            z-index: 1;
+        }
+
+        .intro-text strong {
+            color: var(--primary-dark);
+        }
+
+        /* Sections */
+        .section {
+            background: var(--bg-card);
+            border-radius: var(--radius);
+            padding: 24px;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 20px var(--shadow);
+            border: 1px solid var(--border);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .section:active {
+            transform: scale(0.99);
+        }
+
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+            border-radius: 8px;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        .section-title {
+            font-size: 17px;
+            font-weight: 600;
+            color: var(--text-main);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-content {
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 1.85;
+            padding-left: 38px;
+        }
+
+        .section-content p {
+            margin-bottom: 12px;
+        }
+
+        .section-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-content ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .section-content ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+        }
+
+        .section-content ul li::before {
+            content: '•';
+            color: var(--primary);
+            font-size: 18px;
+            position: absolute;
+            left: 4px;
+            top: -2px;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #FFF8F0, #FEF3E8);
+            border-left: 3px solid var(--primary);
+            padding: 14px 16px;
+            border-radius: 0 10px 10px 0;
+            margin: 14px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        .contact-link {
+            color: var(--primary-dark);
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+
+        .contact-link:hover,
+        .contact-link:active {
+            border-bottom-color: var(--primary-dark);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 32px 20px 20px;
+            color: var(--text-light);
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .footer-logo {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 6px;
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--border), transparent);
+            margin: 24px 0;
+            border: none;
+        }
+
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Dark mode support */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-warm: #1A1614;
+                --bg-card: #25201D;
+                --text-main: #E8E8E8;
+                --text-secondary: #B0B0B0;
+                --text-light: #707070;
+                --border: #3A322D;
+                --shadow: rgba(0, 0, 0, 0.3);
+            }
+            body {
+                background: linear-gradient(180deg, #1A1614 0%, #1F1A17 100%);
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header, .intro-card, .section, .footer {
+            animation: fadeInUp 0.5s ease-out forwards;
+            opacity: 0;
+        }
+
+        .intro-card { animation-delay: 0.1s; }
+        .section:nth-child(3) { animation-delay: 0.15s; }
+        .section:nth-child(4) { animation-delay: 0.2s; }
+        .section:nth-child(5) { animation-delay: 0.25s; }
+        .section:nth-child(6) { animation-delay: 0.3s; }
+        .section:nth-child(7) { animation-delay: 0.35s; }
+        .section:nth-child(8) { animation-delay: 0.4s; }
+        .section:nth-child(9) { animation-delay: 0.45s; }
+        .footer { animation-delay: 0.5s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="app-name">Norv Pillar</div>
+            <div class="page-title">Privacy Policy</div>
+            <div class="effective-date">Effective Date: December 4, 2026</div>
+        </header>
+
+        <!-- Intro -->
+        <div class="intro-card">
+            <p class="intro-text">
+                Welcome to <strong>Norv Pillar</strong>. We deeply value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you use our application. By using Norv Pillar, you agree to the practices described in this policy.
+            </p>
+        </div>
+
+        <!-- Section 1 -->
+        <div class="section">
+            <div class="section-title">
+                <span class="section-number">1</span>
+                Information We Collect
+            </div>
+            <div class="section-content">
+                <p>We may collect the following types of information:</p>
+                <ul>
+                    <li><strong>Personal Information:</strong> Such as your name, email address, and profile details when you voluntarily provide them.</li>
+                    <li><strong>Usage Data:</strong> Information about how you interact with the app, including features accessed and time spent.</li>
+                    <li><strong>Device Information:</strong> Device type, operating system, and unique device identifiers for optimization purposes.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="section">
+            <div class="section-title">
+                <span class="section-number">2</span>
+                How We Use Your Information
+            </div>
+            <div class="section-content">
+                <p>Your information helps us deliver a better experience:</p>
+                <ul>
+                    <li>To provide, maintain, and improve our services</li>
+                    <li>To personalize your in-app experience</li>
+                    <li>To communicate with you regarding updates and support</li>
+                    <li>To ensure security and prevent fraudulent activities</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="section">
+            <div class="section-title">
+                <span class="section-number">3</span>
+                Data Sharing & Disclosure
+            </div>
+            <div class="section-content">
+                <p>We do not sell your personal information. We may share data only in these circumstances:</p>
+                <ul>
+                    <li>With trusted service providers who assist in operating our app (under strict confidentiality)</li>
+                    <li>When required by law or to protect our legal rights</li>
+                    <li>In connection with a merger or acquisition, with prior notice to you</li>
+                </ul>
+                <div class="highlight-box">
+                    <p>🔒 Your data is never sold to third-party advertisers or marketers.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="section">
+            <div class="section-title">
+                <span class="section-number">4</span>
+                Data Security
+            </div>
+            <div class="section-content">
+                <p>We implement industry-standard security measures including encryption, access controls, and regular security audits to protect your information from unauthorized access, alteration, or disclosure.</p>
+            </div>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="section">
+            <div class="section-title">
+                <span class="section-number">5</span>
+                Your Rights & Choices
+            </div>
+            <div class="section-content">
+                <p>You have the right to:</p>
+                <ul>
+                    <li>Access, update, or delete your personal information</li>
+                    <li>Opt out of non-essential data collection</li>
+                    <li>Request a copy of your data in a portable format</li>
+                </ul>
+                <p>To exercise these rights, please contact us at <a href="mailto:norvpillarmarting@gmail.com" class="contact-link">norvpillarmarting@gmail.com</a></p>
+            </div>
+        </div>
+
+        <!-- Section 6 -->
+        <div class="section">
+            <div class="section-title">
+                <span class="section-number">6</span>
+                Children's Privacy
+            </div>
+            <div class="section-content">
+                <p>Norv Pillar is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal data, please contact us immediately.</p>
+            </div>
+        </div>
+
+        <!-- Section 7 -->
+        <div class="section">
+            <div class="section-title">
+                <span class="section-number">7</span>
+                Changes to This Policy
+            </div>
+            <div class="section-content">
+                <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the "Effective Date" above. We encourage you to review this policy periodically.</p>
+            </div>
+        </div>
+
+        <!-- Section 8 -->
+        <div class="section">
+            <div class="section-title">
+                <span class="section-number">8</span>
+                Contact Us
+            </div>
+            <div class="section-content">
+                <p>If you have any questions or concerns about this Privacy Policy, please reach out to us:</p>
+                <p style="margin-top: 12px;">
+                    📧 Email: <a href="mailto:norvpillarmarting@gmail.com" class="contact-link">norvpillarmarting@gmail.com</a>
+                </p>
+                <p>📱 App: Norv Pillar</p>
+            </div>
+        </div>
+
+        <hr class="divider">
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-logo">Norv Pillar</div>
+            <p>© 2026 Norv Pillar. All rights reserved.</p>
+            <p>This Privacy Policy was last updated on December 4, 2026.</p>
+        </footer>
+    </div>
+</body>
+</html>
